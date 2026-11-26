@@ -96,6 +96,11 @@
       "source": "/offres-es.html",
       "destination": "/accompagnement-ia-es.html",
       "permanent": true
+    },
+    {
+      "source": "/accueil.html",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
